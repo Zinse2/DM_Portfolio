@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Shield and padlock connected to four network nodes</title>
+  <rect width="640" height="420" rx="28" fill="#11192a"/>
+  <g fill="none" stroke="#49e6cb" stroke-width="3">
+    <path d="M222 160H126V105H90m132 153H126v56H90m328-154h96v-55h36m-132 153h96v56h36"/>
+    <circle cx="72" cy="105" r="18"/><circle cx="72" cy="314" r="18"/><circle cx="568" cy="105" r="18"/><circle cx="568" cy="314" r="18"/>
+    <path fill="#1d3244" stroke-width="5" d="M320 67c36 21 68 32 104 37v90c0 68-37 118-104 159-67-41-104-91-104-159v-90c36-5 68-16 104-37Z"/>
+  </g>
+  <path d="M290 203v-24a30 30 0 0 1 60 0v24" fill="none" stroke="#def7ff" stroke-width="10"/>
+  <rect x="273" y="198" width="94" height="71" rx="13" fill="#b39eff"/>
+  <circle cx="320" cy="228" r="8" fill="#11192a"/>
+  <path d="M320 232v15" stroke="#11192a" stroke-width="6" stroke-linecap="round"/>
+</svg>

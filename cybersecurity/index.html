@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A one-page website about Ethan Zins's interest in cybersecurity.">
+  <title>Inside Cybersecurity | Ethan Zins</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Inside Cybersecurity home">
+      <span class="brand-mark" aria-hidden="true">EZ</span>
+      <span>Inside Cybersecurity</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="../index.html#web">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#challenge">Challenge</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">My favorite hobby</p>
+        <h1 id="hero-title">Exploring the world of <span>cybersecurity</span></h1>
+        <p class="hero-text">
+          Cybersecurity combines technology, problem-solving, and constant learning.
+          I enjoy understanding how digital threats work and how safer systems can be built.
+        </p>
+        <a class="button" href="#challenge">Try the security challenge</a>
+      </div>
+
+      <figure class="hero-visual">
+        <img src="assets/cyber-defense.svg" alt="Illustration of a shield and padlock connected to four network nodes">
+        <figcaption>Understanding how systems fail is the first step toward making them safer.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="section-label">Why it interests me</p>
+        <h2 id="about-title">Every problem feels like a digital puzzle.</h2>
+      </div>
+      <div class="about-copy">
+        <p>
+          Cybersecurity is the practice of protecting computers, networks, and information from misuse or attack.
+          What makes it interesting to me is that there is always something new to investigate, whether it is a suspicious email,
+          an unusual login, or a weakness in a system.
+        </p>
+        <p>
+          I enjoy the mix of logical thinking and creativity. Solving a security problem requires paying attention to small details,
+          considering how an attacker might think, and choosing a responsible way to protect people and technology.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="interests" aria-labelledby="interests-title">
+      <p class="section-label">What I enjoy</p>
+      <h2 id="interests-title">Three sides of cybersecurity</h2>
+
+      <div class="card-grid">
+        <article class="interest-card">
+          <span class="card-number">01</span>
+          <h3>Detecting clues</h3>
+          <p>Small details in messages, files, and system activity can reveal a much larger security problem.</p>
+        </article>
+
+        <article class="interest-card">
+          <span class="card-number">02</span>
+          <h3>Building defenses</h3>
+          <p>Strong passwords, updates, backups, and careful access controls work together to make systems safer.</p>
+        </article>
+
+        <article class="interest-card">
+          <span class="card-number">03</span>
+          <h3>Learning constantly</h3>
+          <p>Technology and threats keep changing, so cybersecurity always offers a new tool or idea to explore.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section challenge" id="challenge" aria-labelledby="challenge-title">
+      <div class="challenge-intro">
+        <p class="section-label">Interactive challenge</p>
+        <h2 id="challenge-title">Would you trust this message?</h2>
+        <p>Read the sample email, look for suspicious details, and then reveal the warning signs.</p>
+      </div>
+
+      <div class="email-card" aria-label="Example of a suspicious email">
+        <div class="email-header">
+          <p><strong>From:</strong> IT Support &lt;security-update@example-mail.net&gt;</p>
+          <p><strong>Subject:</strong> URGENT: Your account will close today</p>
+        </div>
+        <div class="email-body">
+          <p>Hello user,</p>
+          <p>We detected a problem with your account. Verify your password immediately to prevent your access from being removed.</p>
+          <span class="fake-button">VERIFY ACCOUNT</span>
+        </div>
+
+        <details>
+          <summary>Reveal the warning signs</summary>
+          <ul>
+            <li>The message creates pressure with urgent language.</li>
+            <li>The sender uses an unfamiliar domain.</li>
+            <li>It asks for a password through a link.</li>
+            <li>The greeting is vague instead of using the recipient's name.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <p class="section-label">My takeaway</p>
+      <h2 id="closing-title">Curiosity can become a defense.</h2>
+      <p>The more I learn about cybersecurity, the better prepared I am to recognize risks and make smarter decisions online.</p>
+      <a class="text-link" href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and coded by Ethan Zins</p>
+    <p>Fundamentals of Digital Media</p>
+  </footer>
+</body>
+</html>

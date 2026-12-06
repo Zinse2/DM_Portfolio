@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ethan Zins's Fundamentals of Digital Media portfolio: six projects in design, photography, 3D, video, web, and prototyping.">
+  <title>Ethan Zins | Digital Media Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to the projects</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#top"><span aria-hidden="true">EZ</span> Ethan Zins</a>
+    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#reflection">Reflection</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="portfolio-title">
+      <div>
+        <p class="eyebrow">Fundamentals of Digital Media</p>
+        <h1 id="portfolio-title">Digital media<br><em>portfolio.</em></h1>
+        <p class="intro">Six projects, from a campus app poster to a clickable prototype. In between: a soccer photo edit, a 3D mug, a short film, and a website about cybersecurity.</p>
+        <a class="button" href="#work">Explore the projects</a>
+      </div>
+      <nav class="contents" aria-label="Portfolio projects">
+        <p class="eyebrow">In this showcase</p>
+        <a href="#graphic">CampusCircle graphic <span>Canva</span></a>
+        <a href="#photo">Soccer photo edit <span>Photoshop</span></a>
+        <a href="#mug">Coffee mug <span>Blender</span></a>
+        <a href="#frog">The frog film <span>DaVinci Resolve</span></a>
+        <a href="#web">Inside Cybersecurity <span>HTML / CSS</span></a>
+        <a href="#prototype">CampusCircle prototype <span>Figma</span></a>
+      </nav>
+    </section>
+
+    <div class="work wrap" id="work">
+      <section class="project split" id="graphic" aria-labelledby="graphic-title">
+        <div>
+          <p class="eyebrow">Social media design <span>Canva</span></p>
+          <h2 id="graphic-title">CampusCircle: the poster</h2>
+          <p>I designed a social media graphic for a fictional app that helps students find campus events, clubs, and people nearby.</p>
+          <p class="note">Poppins gives the headline a bold, geometric look. Glacial Indifference keeps the supporting copy simple, while the bright pink button stands out against the purple and teal palette.</p>
+        </div>
+        <figure class="poster"><img src="assets/campuscircle-poster.webp" width="1080" height="1350" alt="CampusCircle beta poster with a phone mockup and the headline Your campus. Your circle." loading="lazy"><figcaption>Final social media graphic</figcaption></figure>
+      </section>
+
+      <section class="project" id="photo" aria-labelledby="photo-title">
+        <p class="eyebrow">Photo editing <span>Photoshop</span></p>
+        <h2 id="photo-title">Keeping the focus on the play</h2>
+        <p>I tightened the crop around the challenge for the ball, removed small distractions, and used Brightness/Contrast and Vibrance adjustment layers to bring out the players without losing the feel of the original photograph.</p>
+        <div class="comparison">
+          <figure><img src="assets/soccer-before.webp" width="1440" height="960" alt="Original soccer photograph with a wider view of the field and surrounding players" loading="lazy"><figcaption>Before · Original framing</figcaption></figure>
+          <figure><img src="assets/soccer-after.webp" width="971" height="960" alt="Edited soccer photograph cropped closer to the players challenging for the ball" loading="lazy"><figcaption>After · Crop, retouching, and color adjustments</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="project split" id="mug" aria-labelledby="mug-title">
+        <div>
+          <p class="eyebrow">3D modeling <span>Blender</span></p>
+          <h2 id="mug-title">Modeling a coffee mug</h2>
+          <p>I started with a cylinder, then inset and extruded the top face to make the hollow interior. I used a torus for the handle and softened the edges with a bevel and smooth shading.</p>
+          <p class="note">The scene uses teal for the mug, dark brown for the coffee, and lighter brown for the tabletop. I set the camera at a three-quarter angle to show the opening and handle together.</p>
+        </div>
+        <!-- When the final render is available, replace this process panel with a figure containing that image. -->
+        <aside class="panel" aria-label="Mug modeling process">
+          <p class="eyebrow">Modeling notes</p>
+          <dl><dt>Body</dt><dd>Cylinder with an inset rim and hollow interior</dd><dt>Handle</dt><dd>Rotated and scaled torus</dd><dt>Finish</dt><dd>Beveled edges, smooth shading, and teal material</dd></dl>
+        </aside>
+      </section>
+
+      <section class="project" id="frog" aria-labelledby="frog-title">
+        <p class="eyebrow">Short film <span>DaVinci Resolve</span></p>
+        <h2 id="frog-title">The frog film</h2>
+        <p>I filmed my girlfriend’s frog for a 30-second editing exercise. Working with a small subject gave me a chance to practice framing and use the timing of the cuts to keep a short video moving.</p>
+        <figure><video controls playsinline preload="none" poster="assets/frog-poster.webp" width="1280" height="720" aria-label="The frog film"><source src="assets/frog-film.mp4" type="video/mp4"><a href="assets/frog-film.mp4">Download the frog film</a></video><figcaption>Short film · About 30 seconds</figcaption></figure>
+      </section>
+
+      <section class="project split" id="web" aria-labelledby="web-title">
+        <div>
+          <p class="eyebrow">Web design <span>HTML / CSS</span></p>
+          <h2 id="web-title">Inside Cybersecurity</h2>
+          <p>I built a responsive webpage about why I enjoy cybersecurity. The interactive challenge asks visitors to inspect a fictional message and identify signs of phishing.</p>
+          <a class="button secondary" href="cybersecurity/index.html">Open the cybersecurity site</a>
+        </div>
+        <aside class="panel web-preview" aria-label="Interactive project preview">
+          <p class="eyebrow">Interactive preview</p>
+          <h3>Would you trust this message?</h3>
+          <p>“Verify your password immediately to keep access to your account.”</p>
+          <details><summary>Reveal the warning signs</summary><p>The message pressures you to act quickly and requests a password. Instead of following its instructions, check your account through the official site or contact your IT team.</p></details>
+        </aside>
+      </section>
+
+      <section class="project" id="prototype" aria-labelledby="prototype-title">
+        <p class="eyebrow">Interface design <span>Figma</span></p>
+        <h2 id="prototype-title">CampusCircle: the prototype</h2>
+        <p>I returned to the idea from the poster and built a five-screen mobile prototype. The main path takes a student from the welcome screen to campus events, into Spring Social, and on to their profile.</p>
+        <figure class="screens"><a href="assets/campuscircle-screens.webp"><img src="assets/campuscircle-screens.webp" width="2048" height="826" alt="Five CampusCircle app screens: Welcome, Home, Explore, Spring Social event details, and Profile" loading="lazy"></a><figcaption>Select the image for a full-size view of all five screens.</figcaption></figure>
+        <a class="button" href="https://www.figma.com/design/US3tfYlmj30lB45A4NtRYN/Senior-Design-Figma?node-id=13-373">Open the Figma project</a>
+        <p class="small">In Figma, choose Present to try the linked screens.</p>
+      </section>
+    </div>
+    <section class="reflection wrap" id="reflection" aria-labelledby="reflection-title">
+      <p class="eyebrow">Course reflection</p>
+      <h2 id="reflection-title">What I’ll take into the next project</h2>
+      <p>Working across different tools helped me see that small choices guide what people notice. A tighter crop brings attention to the action in a photo. A clearer button tells someone where to go in an app. I want to keep testing those choices early, while they’re still easy to change.</p>
+    </section>
+  </main>
+  <footer class="wrap"><span>Ethan Zins · Digital Media Showcase</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
